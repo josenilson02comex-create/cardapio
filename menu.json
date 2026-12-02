@@ -334,7 +334,7 @@
     {
       "n": "Coca-cola 1L",
       "preco": 11,
-      "on": true
+      "on": false
     },
     {
       "n": "Coca-Cola Zero 1L",
@@ -350,5 +350,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-02T01:23:56.337Z"
+  "atualizadoEm": "2026-12-02T13:50:20.372Z"
 }
