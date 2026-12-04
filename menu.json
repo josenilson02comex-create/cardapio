@@ -67,32 +67,19 @@
           "n": "Arroz branco",
           "on": true,
           "extra": 0,
-          "tipo": "adicional",
-          "com": [
-            "Feijão tropeiro",
-            "Feijão de caldo"
-          ]
+          "tipo": "principal"
         },
         {
           "n": "Arroz temperado",
           "on": false,
           "extra": 0,
-          "tipo": "adicional",
-          "com": [
-            "Feijão tropeiro",
-            "Feijão de caldo"
-          ]
+          "tipo": "principal"
         },
         {
           "n": "Espaguete com molho artesanal",
           "on": true,
           "extra": 0,
-          "tipo": "adicional",
-          "com": [
-            "Feijão tropeiro",
-            "Feijão de caldo",
-            "Baião cremoso"
-          ]
+          "tipo": "principal"
         }
       ],
       "combinar": true
@@ -350,5 +337,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-04T14:36:27.819Z"
+  "atualizadoEm": "2026-12-04T16:30:26.986Z"
 }
