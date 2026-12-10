@@ -47,13 +47,13 @@
       "itens": [
         {
           "n": "Feijão tropeiro",
-          "on": true,
+          "on": false,
           "extra": 0,
           "tipo": "principal"
         },
         {
           "n": "Feijão de caldo",
-          "on": false,
+          "on": true,
           "extra": 0,
           "tipo": "principal"
         },
@@ -96,7 +96,7 @@
       "itens": [
         {
           "n": "Carne de panela",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -111,7 +111,7 @@
         },
         {
           "n": "Frango grelhado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -121,7 +121,7 @@
         },
         {
           "n": "Fígado acebolado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -131,7 +131,7 @@
         },
         {
           "n": "Frango empanado",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -141,7 +141,7 @@
         },
         {
           "n": "Panqueca de frango",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -156,12 +156,12 @@
         },
         {
           "n": "Ovo frito",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
           "n": "Bisteca acebolada",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -171,12 +171,12 @@
         },
         {
           "n": "Linguiça assada",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
           "n": "Frango assado",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -281,6 +281,11 @@
           "n": "Mix de folhas ( Rúcula, Couve folha e Alface)",
           "on": false,
           "extra": 0
+        },
+        {
+          "n": "Purê de banana da terra",
+          "on": true,
+          "extra": 0
         }
       ]
     }
@@ -340,5 +345,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-09T17:37:03.915Z"
+  "atualizadoEm": "2026-12-10T01:18:44.119Z"
 }
