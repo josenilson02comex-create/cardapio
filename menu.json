@@ -182,7 +182,7 @@
         },
         {
           "n": "Toscana acebolada",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -361,5 +361,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-16T16:11:58.514Z"
+  "atualizadoEm": "2026-12-16T16:44:37.338Z"
 }
