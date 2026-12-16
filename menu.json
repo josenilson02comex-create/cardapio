@@ -122,7 +122,7 @@
         },
         {
           "n": "Costela bovina assada",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -361,5 +361,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-15T23:34:38.532Z"
+  "atualizadoEm": "2026-12-16T13:24:25.970Z"
 }
