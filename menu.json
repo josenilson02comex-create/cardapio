@@ -325,7 +325,7 @@
     {
       "n": "Cajuína São Geraldo 350ml",
       "preco": 6,
-      "on": true
+      "on": false
     },
     {
       "n": "Coca-Cola Zero 350ml",
@@ -340,7 +340,7 @@
     {
       "n": "Cajuína São Geraldo Zero 350ml",
       "preco": 6,
-      "on": true
+      "on": false
     },
     {
       "n": "Coca-cola 1L",
@@ -361,5 +361,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-17T01:21:34.389Z"
+  "atualizadoEm": "2026-12-17T17:03:21.095Z"
 }
