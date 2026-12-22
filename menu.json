@@ -4,7 +4,7 @@
     "sub": "PNZ",
     "whatsapp": "5587981500788",
     "instagram": "zerohora.pnz",
-    "aberto": false,
+    "aberto": true,
     "aviso": "",
     "avisoFechado": "Estamos fechados no momento. Volte no nosso horário de funcionamento!",
     "taxaEntrega": 0,
@@ -112,7 +112,7 @@
       "itens": [
         {
           "n": "Carne de panela",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -127,7 +127,7 @@
         },
         {
           "n": "Frango grelhado",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -137,7 +137,7 @@
         },
         {
           "n": "Fígado acebolado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -147,7 +147,7 @@
         },
         {
           "n": "Frango empanado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -230,12 +230,12 @@
         },
         {
           "n": "Purê de batata",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
           "n": "Farofa",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -245,7 +245,7 @@
         },
         {
           "n": "Batata frita",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -255,17 +255,17 @@
         },
         {
           "n": "Batata rustica",
-          "on": true,
-          "extra": 0
-        },
-        {
-          "n": "Batata doce",
           "on": false,
           "extra": 0
         },
         {
-          "n": "Macaxeira assada",
+          "n": "Batata doce",
           "on": true,
+          "extra": 0
+        },
+        {
+          "n": "Macaxeira assada",
+          "on": false,
           "extra": 0
         },
         {
@@ -285,7 +285,7 @@
         },
         {
           "n": "Batata palha",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -361,5 +361,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-21T16:44:09.664Z"
+  "atualizadoEm": "2026-12-22T12:26:51.420Z"
 }
