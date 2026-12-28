@@ -4,7 +4,7 @@
     "sub": "PNZ",
     "whatsapp": "5587981500788",
     "instagram": "zerohora.pnz",
-    "aberto": false,
+    "aberto": true,
     "aviso": "",
     "avisoFechado": "Estamos fechados no momento. Volte no nosso horário de funcionamento!",
     "taxaEntrega": 0,
@@ -47,13 +47,13 @@
       "itens": [
         {
           "n": "Feijão tropeiro",
-          "on": false,
+          "on": true,
           "extra": 0,
           "tipo": "principal"
         },
         {
           "n": "Feijão de caldo",
-          "on": true,
+          "on": false,
           "extra": 0,
           "tipo": "principal"
         },
@@ -122,12 +122,12 @@
         },
         {
           "n": "Costela bovina assada",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
           "n": "Frango grelhado",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -137,7 +137,7 @@
         },
         {
           "n": "Fígado acebolado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -147,7 +147,7 @@
         },
         {
           "n": "Frango empanado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -177,12 +177,12 @@
         },
         {
           "n": "Bisteca acebolada",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
           "n": "Toscana acebolada",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -197,7 +197,7 @@
         },
         {
           "n": "Bife em tiras acebolado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -235,7 +235,7 @@
         },
         {
           "n": "Farofa",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -255,7 +255,7 @@
         },
         {
           "n": "Batata rustica",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -265,12 +265,12 @@
         },
         {
           "n": "Macaxeira assada",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
           "n": "Refogado de abobora",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -325,7 +325,7 @@
     {
       "n": "Cajuína São Geraldo 350ml",
       "preco": 6,
-      "on": false
+      "on": true
     },
     {
       "n": "Coca-Cola Zero 350ml",
@@ -340,7 +340,7 @@
     {
       "n": "Cajuína São Geraldo Zero 350ml",
       "preco": 6,
-      "on": false
+      "on": true
     },
     {
       "n": "Coca-cola 1L",
@@ -355,11 +355,11 @@
     {
       "n": "Guaraná São Geraldo 1L",
       "preco": 11,
-      "on": false
+      "on": true
     }
   ],
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-23T17:06:12.913Z"
+  "atualizadoEm": "2026-12-28T01:26:23.808Z"
 }
