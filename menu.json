@@ -4,7 +4,7 @@
     "sub": "PNZ",
     "whatsapp": "5587981500788",
     "instagram": "zerohora.pnz",
-    "aberto": false,
+    "aberto": true,
     "aviso": "",
     "avisoFechado": "Estamos fechados no momento. Volte no nosso horário de funcionamento!",
     "taxaEntrega": 0,
@@ -117,7 +117,7 @@
         },
         {
           "n": "Fricassê de frango",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -127,7 +127,7 @@
         },
         {
           "n": "Frango grelhado",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -147,7 +147,7 @@
         },
         {
           "n": "Frango empanado",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -157,7 +157,7 @@
         },
         {
           "n": "Panqueca de frango",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -182,7 +182,7 @@
         },
         {
           "n": "Toscana acebolada",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -197,7 +197,7 @@
         },
         {
           "n": "Bife em tiras acebolado",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -235,7 +235,7 @@
         },
         {
           "n": "Farofa",
-          "on": false,
+          "on": true,
           "extra": 0
         },
         {
@@ -255,7 +255,7 @@
         },
         {
           "n": "Batata rustica",
-          "on": true,
+          "on": false,
           "extra": 0
         },
         {
@@ -340,7 +340,7 @@
     {
       "n": "Cajuína São Geraldo Zero 350ml",
       "preco": 6,
-      "on": true
+      "on": false
     },
     {
       "n": "Coca-cola 1L",
@@ -361,5 +361,5 @@
   "admin": {
     "senhaHash": "484da598c15bf6413d057a9894c1539380c2c797617e83373ee0450a8be1acc1"
   },
-  "atualizadoEm": "2026-12-28T18:09:45.623Z"
+  "atualizadoEm": "2026-12-29T12:18:30.633Z"
 }
